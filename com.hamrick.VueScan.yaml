@@ -36,8 +36,8 @@ modules:
         filename: vuescan.tgz
         only-arches: [x86_64]
         url: https://files.hamrick.com/vuex6498.tgz
-        sha256: 66e829c84797194953473e2e372b45df068d05d65eb6621b9b11fc6e99311904
-        size: 55794704
+        sha256: e6023d67b4b9a7b4e6f1259396d3acfe030bd8d5c3166b8b2114ba16d1a5eb84
+        size: 55796591
         x-checker-data:
           type: rotating-url
           url: https://www.hamrick.com/files/vuex6498.tgz
@@ -45,8 +45,8 @@ modules:
         filename: vuescan.tgz
         only-arches: [aarch64]
         url: https://files.hamrick.com/vuea6498.tgz
-        sha256: 7de2a987e84100702af81da8bbef2c871c77f6ab5cec5f536737629bfeae5a60
-        size: 53853285
+        sha256: 50e27796775d13eadb739ceb488cc75240ec9dcfcbb6081b2547b388cdfda0fb
+        size: 53850211
         x-checker-data:
           type: rotating-url
           url: https://www.hamrick.com/files/vuea6498.tgz
